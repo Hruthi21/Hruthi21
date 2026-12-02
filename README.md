@@ -85,8 +85,8 @@ domains:   [AgriTech, HealthTech, Security]
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Hruthi21&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hruthi21&layout=compact&theme=radical&hide_border=true" alt="Top Languages"/>
+  <img height="170" src="https://github-readme-stats-swart-nine-53.vercel.app/api?username=Hruthi21&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats"/>
+  <img height="170" src="https://github-readme-stats-swart-nine-53.vercel.app/api/top-langs/?username=Hruthi21&layout=compact&theme=radical&hide_border=true" alt="Top Languages"/>
 </p>
 
 <p align="center">
