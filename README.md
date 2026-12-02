@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/Hruthi21">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=7873F5&center=true&vCenter=true&width=650&lines=B.Tech+ISE+(AI+%26+Robotics)+%40+Presidency+University;Aspiring+AI+%26+Robotics+Engineer+%F0%9F%A4%96;Building+intelligent+machines+for+real-world+problems+%F0%9F%8C%B1;3x+Hackathon+Winner+%F0%9F%8F%86" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=7873F5&center=true&vCenter=true&width=820&height=45&lines=B.Tech+ISE+(AI+%26+Robotics)+%40+Presidency+University;Aspiring+AI+%26+Robotics+Engineer+%F0%9F%A4%96;Building+intelligent+machines+for+real-world+problems+%F0%9F%8C%B1;4x+Hackathon+Award+Winner+%F0%9F%8F%86" alt="Typing SVG" />
   </a>
 </p>
 
