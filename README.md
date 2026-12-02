@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/hruthik-gowda-a-739216332/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:hruthik.gowda212005@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:hruthikgowda.22005@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://github.com/Hruthi21"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <img src="https://img.shields.io/badge/Bengaluru,%20India-FF9933?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
 </p>
@@ -111,7 +111,7 @@ domains:   [AgriTech, HealthTech, Security]
 <p align="center">
   Interested in <b>AI, IoT, robotics</b>, or building tech for <b>agriculture and healthcare</b>? Let's talk!<br/><br/>
   <a href="https://www.linkedin.com/in/hruthik-gowda-a-739216332/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
-  <a href="mailto:hruthik.gowda212005@gmail.com"><img src="https://img.shields.io/badge/Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"/></a>
+  <a href="mailto:hruthikgowda.22005@gmail.com"><img src="https://img.shields.io/badge/Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"/></a>
 </p>
 
 ---
